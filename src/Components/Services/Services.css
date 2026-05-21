@@ -1,0 +1,40 @@
+.servis_box{
+ display: flex;
+ flex-direction: column;
+ align-items: start;
+ gap: 20px;
+}
+.servis_box-p{
+    max-width: 200px;
+}
+.servis_box-p{
+    display: flex;
+    width: 185px;
+}
+.servis_title{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 130px;
+    margin-bottom: 130px;
+    flex-wrap: wrap;
+}
+.servis_box-text{
+    width: 200px;
+}
+.servis_img,
+.servis_img2{
+    display: flex;
+    margin: auto;
+    width: 100%;
+    max-width: 1265px;
+}
+.servis_img2{
+    margin-top: 130px;
+    margin-bottom: 130px;
+}
+
+.servis_card-img{
+    display: flex;
+    max-width: 300px;
+    width: 100%;
+}
